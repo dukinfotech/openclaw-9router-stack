@@ -1,0 +1,6 @@
+[submodule "9router"]
+	path = 9router
+	url = https://github.com/decolua/9router
+[submodule "openclaw"]
+	path = openclaw
+	url = https://github.com/openclaw/openclaw

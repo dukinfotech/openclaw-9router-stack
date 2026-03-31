@@ -1,0 +1,4 @@
+.env
+openclaw_workspace/
+openclaw_config/*
+!openclaw_config/openclaw.json
