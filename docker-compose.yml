@@ -94,10 +94,8 @@ services:
     tty: true
     init: true
     entrypoint: [ "node", "dist/index.js" ]
-    command: [ "dashboard" ]
     depends_on:
-      openclaw-gateway:
-        condition: service_healthy
+      - openclaw-gateway
 
 volumes:
   9router_data:

@@ -66,7 +66,7 @@
         }
       },
       "allowFrom": [
-        "-1001066197625"
+        "1001066197625"
       ],
       "groupPolicy": "allowlist",
       "streaming": "partial"
